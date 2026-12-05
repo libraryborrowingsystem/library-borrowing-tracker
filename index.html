@@ -40,7 +40,7 @@
           <input id="book-title" type="text" maxlength="80" placeholder="e.g. The Little Prince" required>
           <label for="book-author">Author</label>
           <input id="book-author" type="text" maxlength="60" placeholder="e.g. Antoine de Saint-Exupéry" required>
-          <button class="add-button" type="submit">＋ Add book</button>
+          <div class="book-form-actions"><button id="cancel-edit" class="cancel-button" type="button" hidden>Cancel</button><button id="book-submit" class="add-button" type="submit">＋ Add book</button></div>
         </form>
       </section>
 
@@ -71,7 +71,7 @@
       </form>
     </dialog>
 
-    <footer><span>Library Borrowing Tracker</span><span>Saved on this device</span></footer>
+    <footer><span>Library Borrowing Tracker</span><span>Local database · no login · saved on this device</span></footer>
   </main>
 </body>
 </html>
